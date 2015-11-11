@@ -27,6 +27,9 @@
 
 # ESP8266
 ## ESP8266-01
+<p align="center">
+<img src="img/Board_ESP8266_01.png" height="300" align="center">
+</p>
 
 ## ESP8266-03
 <p align="center">
