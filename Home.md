@@ -7,9 +7,10 @@ Here you can find samples of every footprint and module contained in the kicad-l
 * Connectors
 * [Crystals](https://github.com/David-Estevez/kicad-library/wiki/Crystals)
 * ICs
-* LEDs
-* Logos
+* [LEDs](https://github.com/David-Estevez/kicad-library/wiki/Leds)
+* [Logos](https://github.com/David-Estevez/kicad-library/wiki/Logos)
+* [Mechanical](https://github.com/David-Estevez/kicad-library/wiki/Mechanical)
 * Miscellaneous
 * Packages
-* Passives
+* [Passives](https://github.com/David-Estevez/kicad-library/wiki/Passives)
 * Switches
