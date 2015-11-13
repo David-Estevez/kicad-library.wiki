@@ -5,6 +5,7 @@ Here you can find samples of every footprint and module contained in the kicad-l
 # Footprints
 * [Boards](https://github.com/David-Estevez/kicad-library/wiki/Boards)
 * Connectors
+* [Crystals](https://github.com/David-Estevez/kicad-library/wiki/Crystals)
 * ICs
 * LEDs
 * Logos
